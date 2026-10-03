@@ -1,0 +1,27 @@
+{
+  "name": "healthheaven",
+  "version": "1.0.0",
+  "description": "HealthHeaven - Comprehensive Hospital Management System (MERN Stack)",
+  "scripts": {
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "server:start": "npm run start --prefix server",
+    "client:build": "npm run build --prefix client",
+    "build": "npm run client:build",
+    "seed": "npm run seed --prefix server",
+    "test:server": "npm run test --prefix server",
+    "test:client": "npm run test --prefix client",
+    "test": "npm run test:server && npm run test:client"
+  },
+  "keywords": [
+    "mern",
+    "hospital-management",
+    "healthcare",
+    "react",
+    "express",
+    "mongodb",
+    "nodejs"
+  ],
+  "author": "HealthHeaven Team",
+  "license": "ISC"
+}
