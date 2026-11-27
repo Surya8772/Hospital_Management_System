@@ -1,6 +1,6 @@
 import mongoose from "mongoose";
 
-const connectDB = async () => {
+export const connectDB = async () => {
   try {
     if(!process.env.MONGODB_URI){
       console.log("MONGODB_URI missing in Render Environment");
@@ -13,4 +13,14 @@ const connectDB = async () => {
     process.exit(1);
   }
 };
+
+export const disconnectDB = async () => {
+  try {
+    await mongoose.disconnect();
+    console.log("[Database] MongoDB Disconnected");
+  } catch (error) {
+    console.error(`[Database] Disconnect Error: ${error.message}`);
+  }
+};
+
 export default connectDB;
