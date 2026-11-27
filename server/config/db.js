@@ -2,7 +2,7 @@ import mongoose from 'mongoose';
 
 export const connectDB = async () => {
   try {
-    const mongoURI = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/healthheaven';
+    const mongoURI = process.env.MONGODB_URI || 'mongodb+srv://healthheaven:Surya7061@cluster0.zxk7fvd.mongodb.net/healthheaven';
     const conn = await mongoose.connect(mongoURI, {
       autoIndex: true, // Build indexes automatically in development
     });
