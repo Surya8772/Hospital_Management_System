@@ -249,7 +249,7 @@ Create `server/.env` based on `server/.env.example`:
 ```env
 PORT=5000
 NODE_ENV=development
-MONGODB_URI=mongodb://127.0.0.1:27017/healthheaven
+MONGODB_URI=mongodb+srv://hospital management system:Surya7061@cluster0.zxk7fvd.mongodb.net/
 
 JWT_SECRET=supersecret_healthheaven_jwt_token_key_change_in_production_12345
 JWT_EXPIRES_IN=7d
