@@ -1,5 +1,5 @@
-import React from 'react';
-import { Routes, Route, Navigate } from 'react-router-dom';
+import React, { useEffect } from 'react';
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 
 // Layouts
 import PublicLayout from './layouts/PublicLayout';
@@ -38,9 +38,21 @@ import AdminBloodBank from './pages/admin/AdminBloodBank';
 import AdminAmbulance from './pages/admin/AdminAmbulance';
 import AdminContact from './pages/admin/AdminContact';
 
+const ScrollToTop = () => {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+};
+
 export const App = () => {
   return (
-    <Routes>
+    <>
+      <ScrollToTop />
+      <Routes>
       {/* Public Pages Layout */}
       <Route element={<PublicLayout />}>
         <Route path="/" element={<Home />} />
@@ -94,7 +106,8 @@ export const App = () => {
 
       {/* Fallback route */}
       <Route path="*" element={<Navigate to="/" replace />} />
-    </Routes>
+      </Routes>
+    </>
   );
 };
 

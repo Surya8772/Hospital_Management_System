@@ -1,5 +1,8 @@
 # HealthHeaven — Hospital Management System (MERN Stack)
 
+**Live Demo:** [https://hospital-management-system-rust-five.vercel.app/](https://hospital-management-system-rust-five.vercel.app/)  
+*(Note: The deployed backend runs on a free-tier instance and may take 15–20 seconds to wake up on the initial request.)*
+
 HealthHeaven is a complete, full-stack, enterprise-grade **Hospital Management System** architected with the **MERN Stack** (MongoDB, Express.js, React.js with Vite & Tailwind CSS, Node.js). Designed for academic BCA projects, portfolio showcases, and technical architecture interviews.
 
 HealthHeaven provides an integrated digital healthcare environment where:
@@ -249,7 +252,8 @@ Create `server/.env` based on `server/.env.example`:
 ```env
 PORT=5000
 NODE_ENV=development
-MONGODB_URI=mongodb+srv://hospital management system:Surya7061@cluster0.zxk7fvd.mongodb.net/
+MONGODB_URI=mongodb://127.0.0.1:27017/healthheaven
+# Or MongoDB Atlas: mongodb+srv://<username>:<password>@<cluster>.mongodb.net/healthheaven
 
 JWT_SECRET=supersecret_healthheaven_jwt_token_key_change_in_production_12345
 JWT_EXPIRES_IN=7d
